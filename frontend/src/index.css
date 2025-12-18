@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+/* Custom scrollbar - Dark */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #404040;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #525252;
+}
+
+/* Light scrollbar */
+.light ::-webkit-scrollbar-thumb {
+  background: #d4d4d4;
+}
+
+.light ::-webkit-scrollbar-thumb:hover {
+  background: #a3a3a3;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+}
+
+/* Dark theme (default) */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body,
+.dark .app-container {
+  background-color: #0a0a0a;
+  color: #fafafa;
+}
+
+.dark .sidebar {
+  background-color: #0a0a0a;
+  border-color: #262626;
+}
+
+.dark .header {
+  background-color: rgba(10, 10, 10, 0.8);
+  border-color: #262626;
+}
+
+.dark .card {
+  background-color: #171717;
+  border-color: #262626;
+}
+
+/* Light theme */
+.light {
+  color-scheme: light;
+}
+
+.light body,
+.light .app-container {
+  background-color: #f5f5f5;
+  color: #171717;
+}
+
+.light .sidebar {
+  background-color: #ffffff;
+  border-color: #e5e5e5;
+}
+
+.light .header {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-color: #e5e5e5;
+}
+
+.light .card {
+  background-color: #ffffff;
+  border-color: #e5e5e5;
+}
+
+.light .text-white {
+  color: #171717;
+}
+
+.light .text-neutral-400 {
+  color: #525252;
+}
+
+.light .bg-neutral-900 {
+  background-color: #fafafa;
+}
+
+.light .bg-neutral-800 {
+  background-color: #f5f5f5;
+}
+
+.light .border-neutral-800,
+.light .border-neutral-700 {
+  border-color: #e5e5e5;
+}
+
+.light .hover\:bg-neutral-800:hover {
+  background-color: #e5e5e5;
+}
+
+/* Base body style */
+body {
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}

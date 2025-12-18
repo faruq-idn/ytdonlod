@@ -1,0 +1,21 @@
+{
+  "name": "ytdownloader-backend",
+  "version": "1.0.0",
+  "description": "YouTube Downloader Backend - Similar to 4K Downloader",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["youtube", "downloader", "video", "audio"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "uuid": "^9.0.0",
+    "winston": "^3.11.0",
+    "yt-dlp-wrap": "^2.3.12"
+  }
+}
